@@ -1,0 +1,48 @@
+/* CSS Boilerplate */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+color: #fff;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background: var(--bg, #111);
+ 
+}
+.parent{
+  display: flex;
+  padding: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card {
+  width: 200px;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 20px;
+  text-align: center;
+  background-color: #222;
+}
+.card img{
+  height: 70px;
+  width: 70px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.card p {
+  margin: 20px 0;
+}
+.card button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
